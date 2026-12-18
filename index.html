@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pascalyn Setor Kpodo — Computer Engineering | KNUST</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0506; --card:#1a0a0c; --text:#fff5f6; --muted:#d8a8ae;
+  --pink:#ff2d3f; --purple:#0a0a0a; --line:#3a1216;
+  --shadow:0 15px 40px rgba(255,45,63,.20);
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:var(--bg);color:var(--text);transition:.3s}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 5%;background:rgba(13,5,6,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font-family:'Playfair Display',serif;font-size:24px;font-weight:800}.logo span{color:var(--pink)}
+.nav-links{display:flex;gap:24px;font-size:14px;font-weight:500}.nav-links a:hover{color:var(--pink)}
+.btn{padding:11px 20px;border-radius:999px;border:none;cursor:pointer;font-weight:600;font-size:14px}
+.btn-pink{background:linear-gradient(135deg,#ff2d3f,#0a0a0a);color:#fff;box-shadow:0 10px 30px rgba(255,45,63,.35)}
+.btn-ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.toggle{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;color:#fff}
+.hero{max-width:1200px;margin:auto;padding:60px 5% 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;overflow:hidden;border-radius:28px;margin-top:20px;background:#150409}
+.hero-bg{position:absolute;inset:0;background:url('pascalyn-bg.jpg') center/cover no-repeat;filter:blur(4px) brightness(0.85);transform:scale(1.15);opacity:0.40;z-index:0}
+.hero-content,.hero-card{position:relative;z-index:1}
+.badge{display:inline-block;background:#ff2d3f;color:#fff;padding:7px 14px;border-radius:999px;font-size:12px;font-weight:600}
+.hero h1{font-family:'Playfair Display',serif;font-size:54px;line-height:1.05;margin:18px 0 14px}
+.sharp-name{opacity:1;filter:none;text-shadow:0 2px 25px rgba(0,0,0,.8);color:#fff !important}
+.sharp-name span{color:#fff !important}.sharp-name i{color:#ff2d3f !important}
+.hero p.sharp-text{color:#fff !important;text-shadow:0 1px 12px rgba(0,0,0,.8);line-height:1.7}
+.hero-btns{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.chips span{background:#1a0a0c;border:1px solid var(--line);padding:7px 12px;border-radius:999px;font-size:12px;font-weight:600;color:#fff}
+.hero-card{border-radius:28px;overflow:hidden;background:linear-gradient(135deg,#ff2d3f,#0a0a0a,#ff2d3f);padding:3px;box-shadow:var(--shadow)}
+.hero-inner{background:var(--card);border-radius:25px;padding:28px;text-align:center}
+.avatar{width:130px;height:130px;border-radius:50%;background:linear-gradient(135deg,#ff2d3f,#0a0a0a);display:flex;align-items:center;justify-content:center;font-size:56px;margin:0 auto 16px;overflow:hidden;border:3px solid #ff2d3f}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.code-box{background:#0a0a0a;color:#ff5a68;font-family:'JetBrains Mono',monospace;font-size:13px;text-align:left;padding:16px;border-radius:14px;margin-top:18px;line-height:1.7;border:1px solid var(--line)}
+.code-box b{color:#fff}.code-box .green{color:#4ade80}
+section{max-width:1200px;margin:auto;padding:40px 5%}
+.section-head h2{font-family:'Playfair Display',serif;font-size:36px}.section-head p{color:var(--muted);margin-top:8px;line-height:1.6}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+.card:hover{border-color:#ff2d3f}
+.card h3{font-size:18px;margin:12px 0 8px}.card p{color:var(--muted);font-size:14px;line-height:1.7}
+.icon{font-size:30px}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:24px}
+.timeline-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.timeline-card h3{font-family:'Playfair Display',serif;font-size:24px;margin-bottom:10px}
+.timeline-card p{color:var(--muted);font-size:14px;line-height:1.8;margin-bottom:10px}
+.timeline-card p a{color:#ff5a68 !important;font-weight:600}
+.tag{display:inline-block;padding:6px 12px;border-radius:999px;font-size:11px;font-weight:700;background:#2a0a0d;color:#ff5a68}
+.quote{background:linear-gradient(135deg,#ff2d3f,#0a0a0a);color:#fff;border-radius:24px;padding:32px;text-align:center}
+.quote h2{font-family:'Playfair Display',serif;font-size:32px;line-height:1.3}.quote p{margin-top:12px;opacity:.9}
+footer{text-align:center;padding:30px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+footer a{color:#ff5a68 !important}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;justify-content:center}
+.socials a{padding:10px 16px;border-radius:999px;border:1px solid var(--line);font-size:13px;font-weight:600;background:var(--card)}
+@media(max-width:900px){.hero,.timeline{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}.hero h1{font-size:40px}.nav-links{display:none}}
+@media(max-width:520px){.grid3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">Pascalyn<span>.</span></div>
+  <div class="nav-links"><a href="#about">About</a><a href="#journey">My Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  <div style="display:flex;gap:10px;align-items:center"><button class="toggle" onclick="toggleTheme()" id="themeBtn">🌙</button><a href="#contact" class="btn btn-pink">Let's Connect →</a></div>
+</nav>
+
+<header class="hero" id="about">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <span class="badge">✨ FIRST YEAR • COMPUTER ENGINEERING • KNUST</span>
+    <h1 class="sharp-name">Hi, I'm<br><span>Pascalyn</span> Setor <i>Kpodo.</i></h1>
+    <p class="sharp-text">I am a first year Computer Engineering student at Kwame Nkrumah University of Science and Technology (KNUST). I enjoy a few of what life has to offer — I love reading novels, cooking and eating. And I really love the time I get to spend with my family.</p>
+    <div class="hero-btns"><a href="#journey" class="btn btn-pink">My Journey →</a><a href="https://www.linkedin.com/in/pascalyn-kpodo-a08253457/" target="_blank" class="btn btn-ghost" style="background:#fff;color:#000">💼 View LinkedIn</a></div>
+    <div class="chips"><span>📚 Novels</span><span>🍲 Cooking & Eating</span><span>👨‍👩‍👧 Family Time</span><span>💻 Python Starter</span><span>🎨 Graphic Design</span><span>🤟 ASL</span></div>
+  </div>
+  <div class="hero-card"><div class="hero-inner">
+    <div class="avatar"><img src="pascalyn-bg.jpg" alt="Pascalyn Setor Kpodo"></div>
+    <h3 style="font-family:'Playfair Display',serif;font-size:22px">Pascalyn Setor Kpodo</h3>
+    <p style="color:var(--muted);font-size:13px;margin-top:4px">Computer Engineering • KNUST • Katanga Hall</p>
+    <div class="code-box">
+      <span class="green"># hello_world.py</span><br>
+      <b>name</b> = <span style="color:#fde68a">"Pascalyn Setor Kpodo"</span><br>
+      <b>school</b> = <span style="color:#fde68a">"KNUST"</span><br>
+      <b>major</b> = <span style="color:#fde68a">"Computer Engineering"</span><br>
+      <b>passion</b> = [<span style="color:#fde68a">"coding", "design", "family", "novels"</span>]<br>
+      <span class="green">print("Still learning, still growing 🌱")</span>
+    </div>
+    <div class="socials">
+      <a href="mailto:spkpodo@gmail.com">📧 Email</a>
+      <a href="https://www.linkedin.com/in/pascalyn-kpodo-a08253457/" target="_blank">💼 LinkedIn</a>
+    </div>
+    <p style="font-size:12px;color:var(--muted);margin-top:12px">📍 Kumasi, Ghana • KNUST</p>
+  </div></div>
+</header>
+
+<section id="journey">
+  <div class="section-head"><h2>My Journey — Before, During & After TEC</h2><p>Not just a student. A story in progress.</p></div>
+  <div class="timeline">
+    <div class="timeline-card">
+      <span class="tag">BEFORE TEC • HOPE COLLEGE</span>
+      <h3>Where It Started</h3>
+      <p>I completed my secondary school education at <a href="https://hopecollege.edu.gh" target="_blank">Hope College in Gomoa Fetteh</a>.</p>
+      <p>Hope College pushed us to learn beyond books — I became capable to a certain degree in <b style="color:var(--text)">Sign Language (ASL)</b> because the school encouraged students to learn ASL for two out of their three years.</p>
+      <p>Adding to this, I also learned <b style="color:var(--text)">Graphic Designing</b> and I'm a starter in coding using <b style="color:var(--text)">Python</b> through an online tutorial.</p>
+      <p>🤟 ASL • 🎨 Graphic Design • 🐍 Python Basics</p>
+    </div>
+    <div class="timeline-card">
+      <span class="tag">DURING TEC • KNUST</span>
+      <h3>Now — Engineering Life</h3>
+      <p>I am not a proud member of Katanga Hall — however, I am a <b style="color:var(--text)">proud Engineering student.</b> 😅</p>
+      <p>I fellowship with <b style="color:var(--text)">EPSU</b> — the student union of the Evangelical Presbyterian Church of Ghana.</p>
+      <p>For extra-curriculars: I am exceptionally terrible in sports of agility and physical strength 😂 — so for my extra-curricular activity, I am currently under training to join the <b style="color:var(--text)">KNUST Debate Society</b> and by the grace of God and self determination, I shall get there.</p>
+      <p>I seek to further broaden my knowledge of coding while in school.</p>
+      <p>⛪ EPSU • 🗣️ Debate Society (In Training) • 💻 Coding</p>
+    </div>
+  </div>
+  <div class="grid3" id="skills">
+    <div class="card"><div class="icon">🐍</div><h3>Python — Starter</h3><p>Learning Python through online tutorials. Building foundations, writing my first programs, and growing every week. Still learning, still growing.</p><p style="margin-top:10px"><b style="color:var(--pink)">Level: Beginner → Growing</b></p></div>
+    <div class="card"><div class="icon">🎨</div><h3>Graphic Design</h3><p>Designing clean, colourful visuals. I love making things look beautiful — from posters to social media designs.</p><p style="margin-top:10px"><b style="color:var(--pink)">Level: Intermediate</b></p></div>
+    <div class="card"><div class="icon">🤟</div><h3>Sign Language (ASL)</h3><p>Capable to a certain degree in ASL, thanks to Hope College's system that encouraged learning ASL for 2 years. Communication beyond words.</p><p style="margin-top:10px"><b style="color:var(--pink)">Level: Conversational</b></p></div>
+    <div class="card"><div class="icon">📚</div><h3>Reading & Learning</h3><p>Novel lover. I enjoy getting lost in stories — it keeps my imagination sharp and my English strong.</p></div>
+    <div class="card"><div class="icon">🍲</div><h3>Cooking</h3><p>I love cooking and eating. Food is love, and family time around food is my favourite.</p></div>
+    <div class="card"><div class="icon">🗣️</div><h3>Debate — In Training</h3><p>Currently under training to join KNUST Debate Society. Building confidence, critical thinking and public speaking.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="quote">
+    <h2>"By the grace of God and self determination,<br>I shall get there."</h2>
+    <p>— Pascalyn Setor Kpodo, on joining the KNUST Debate Society</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-head"><h2>After TEC?</h2><p>Follow my LinkedIn page to know more — the journey continues.</p></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px" class="timeline">
+    <div class="timeline-card"><h3>Let's Connect</h3><p>I'm open to learning opportunities, mentorship, internships, tech communities, and new friends in engineering.</p><p>📧 Email: <a href="mailto:spkpodo@gmail.com">spkpodo@gmail.com</a><br>💼 LinkedIn: <a href="https://www.linkedin.com/in/pascalyn-kpodo-a08253457/" target="_blank">Pascalyn Kpodo on LinkedIn</a><br>📱 WhatsApp: <b>To be added</b><br>📸 Instagram: <b>To be added</b></p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><a href="mailto:spkpodo@gmail.com" class="btn btn-pink">Email Me 📧</a><a href="https://www.linkedin.com/in/pascalyn-kpodo-a08253457/" target="_blank" class="btn btn-ghost">Connect on LinkedIn 💼</a></div></div>
+    <div class="timeline-card" style="background:linear-gradient(135deg,#ff2d3f,#0a0a0a);color:white"><h3 style="color:white">What's Next?</h3><p style="color:#ffeef7">I seek to further broaden my knowledge of coding while in school. Python today, full-stack tomorrow.</p><p style="color:#ffeef7">This portfolio is just the beginning.</p><div style="background:white;color:#1a1220;padding:16px;border-radius:16px;margin-top:12px"><b>Currently:</b><br>First Year • Computer Engineering • KNUST<br>Learning Python • Training for Debate Society</div></div>
+  </div>
+</section>
+
+<footer>© 2026 Pascalyn Setor Kpodo • Computer Engineering • KNUST<br><a href="mailto:spkpodo@gmail.com">spkpodo@gmail.com</a> • <a href="https://www.linkedin.com/in/pascalyn-kpodo-a08253457/" target="_blank">LinkedIn</a> • Made with ❤️ in Kumasi, Ghana</footer>
+<script>
+function toggleTheme(){ document.body.classList.toggle('dark'); document.getElementById('themeBtn').textContent=document.body.classList.contains('dark')?'☀️':'🌙'; }
+</script>
+</body>
+</html>
